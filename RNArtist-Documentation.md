@@ -1,8 +1,8 @@
 * [What is RNArtist and for what purposes?](What-is-RNArtist-and-for-what-purposes%3F)
 * [RNArtist Functionalities](RNArtist-Functionalities)
   * [Working Session]()
-    * [Open and Save scripts]()
-    * [Open and Save projects]()
+    * [Open and save scripts]()
+    * [Open and save projects]()
 * [RNArtist Components]()
   * The Canvas 2D and its toolbars
   * The Script Editor
