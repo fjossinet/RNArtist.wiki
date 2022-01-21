@@ -1,1 +1,1 @@
-Welcome to the RNArtist wiki!
+[What is RNArtist and for what purposes?](What-is-RNArtist-and-for-what-purposes)
