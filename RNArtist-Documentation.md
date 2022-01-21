@@ -1,4 +1,4 @@
-* [What is RNArtist and for what purposes?](What-is-RNArtist-and-for-what-purposes)
+* [What is RNArtist and for what purposes?](What-is-RNArtist-and-for-what-purposes%3F)
 * [RNArtist Functionalities]()
   * [Working session]()
     * [Open and Save scripts]()
